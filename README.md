@@ -8,7 +8,8 @@ Corrida do futuro contra 7 motos rivais: vire o guidão, empine com o turbo e vo
 - **O botão**: **Turbo** (a moto empina: dá "grau").
 - **Coleta**: cristais de energia.
 - **5 mundos**: Neon City, Planeta Cristal, Velho Oeste, Fundo do Mar, Lua.
-- **Posições na corrida**: ultrapassar sobe; bater faz perder posições.
+- **Largada no grid** com as motos rivais na frente e contagem própria neon (**ACELERA!**).
+- **Posições na corrida**: ultrapassar sobe; bater faz perder posições. **Batida entre motos com física**: a mais rápida empurra a outra, com faíscas e som.
 - **Rampas de salto** com manobras no ar (mortal, giro 360, mortal duplo) e **pistas de turbo** com setas neon.
 - 5 motos futuristas para escolher.
 - **Obstáculos**: buraco e batida em rival fazem perder velocidade, deixam a moto meio transparente e cada um tem o seu som.
@@ -26,7 +27,7 @@ Corrida do futuro contra 7 motos rivais: vire o guidão, empine com o turbo e vo
 4. Escolha da **moto**: as miniaturas de todos ficam lado a lado, o volante passa de uma para outra e o botão confirma (o modelo grande gira na vitrine).
 5. Escolha do **cenário**: a tela mostra a foto grande do cenário, com zoom lento, o nome, uma frase e o som daquele lugar.
 6. Partida de **3 minutos** (muda nas configurações), sem vidas: só pontos e tempo. Bater só deixa o veículo meio transparente por um instante.
-7. **Festa de chegada** própria do jogo e depois o resultado com estrelas. No modo livre o volante escolhe *Menu / De novo / Próxima* e o botão confirma; no modo ficha volta sozinho para o menu. Se ninguém apertar nada, depois de 15 s o jogo volta para a **vitrine**.
+7. **Festa de chegada** própria do jogo e depois o resultado com estrelas. O volante escolhe *Menu / De novo / Próxima* (no modo ficha: *Sair / De novo / Próxima*) e o botão confirma. **No modo ficha, De novo e Próxima pedem uma ficha nova** (aparece "Insira a ficha para jogar!"; colocou a ficha, o botão já fica em Próxima). Se ninguém apertar nada, aparece "Voltando ao início em N" e depois de 15 s o jogo volta para a **vitrine**.
 
 Se a criança não apertar nada, cada escolha confirma sozinha em `TEMPO_ESCOLHA` segundos (10).
 
