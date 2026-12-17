@@ -1,5 +1,7 @@
 # Moto Jet Kids — montagem do controle
 
+![Fotos do Moto Jet Kids](montagem/FOTOS.png)
+
 Duas opções de placa, o mesmo jogo serve para as duas: **Raspberry Pi Pico** (volante com potenciômetro, precisa gravar o programa) ou **Zero Delay** (volante com 2 microswitches, sem programar nada; veja a Opção 2 no fim).
 
 ## Opção 1: Raspberry Pi Pico
